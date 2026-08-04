@@ -1,0 +1,5 @@
+node_modules
+.env
+kidora-sync-db.json
+npm-debug.log
+.DS_Store

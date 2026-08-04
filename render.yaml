@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: kidora-sync-backend
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: DB_PATH
+        value: /var/data/kidora-sync-db.json
+    disk:
+      name: kidora-sync-data
+      mountPath: /var/data
+      sizeGB: 1
